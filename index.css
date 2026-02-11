@@ -1,0 +1,32 @@
+.main-background{
+    background-color:lightblue;
+    background-size: cover;
+}
+.top-background{
+    background-image: url("https://png.pngtree.com/back_origin_pic/03/99/48/bc5c496715ae7dd3662e662af127b755.jpg");
+    height: 90vh;
+    background-size: cover;
+}
+.mainheading{
+    font-family:"caveat";
+    font-size: 120px;
+    color: white;
+    font-style: italic;
+    
+}
+.card{
+    background-color: antiquewhite;
+    height: 400px;
+    width: 250px;
+    text-align: center;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 10px;
+}
+.card-heading{
+    font-size: 35px;
+}
+.image{
+    height: 150px;
+    
+}
